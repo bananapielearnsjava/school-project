@@ -1,8 +1,4 @@
 apples
 bananas
-<<<<<<< HEAD
 eggie
-=======
-cherries
 dragon fruits
->>>>>>> parent of 2669cd2 (add fruits.txt)
